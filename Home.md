@@ -1,4 +1,6 @@
-Welcome to the Wiki_Testing wiki!
+# Welcome to the Wiki_Testing wiki!
+
+## A subsection using h2
 
 This wiki describes the content of the code files in repository Wiki_Testing 
 
